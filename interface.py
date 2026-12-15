@@ -4,7 +4,7 @@ from __init__ import *
 os.environ["GRPC_VERBOSITY"] = "ERROR"
 os.environ["GLOG_minloglevel"] = "2"
 # verificador de chave da API(nao rouba minha key por favor)
-client = genai.Client(api_key="AIzaSyAhifD6gwTUy_t6vd0wjaZnBhoNyVkZIMA")
+client = genai.Client(api_key="")
 # indicador de versao da Gemini AI
 #model_name = "gemini-3-flash-preview"
 #model_name = "gemini-2.5-flash"
